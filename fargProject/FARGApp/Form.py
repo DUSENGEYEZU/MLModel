@@ -1,3 +1,4 @@
+import utils.session
 from . import views
 from . import models
 from django import forms
